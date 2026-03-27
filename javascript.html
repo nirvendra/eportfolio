@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JavaScript — Behaviour & Logic | CET138 — Nirvendra Sunar</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div id="cursor"></div>
+<div id="cursor-trail"></div>
+<nav>
+  <a class="nav-logo" href="index.html">Nirvendra<span> Sunar</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">About</a></li>
+    <li><a href="fullstack.html">Full Stack</a></li>
+    <li><a href="html.html">HTML</a></li>
+    <li><a href="css.html">CSS</a></li>
+    <li><a href="bootstrap.html">Bootstrap</a></li>
+    <li><a href="javascript.html" class="active">JavaScript</a></li>
+  </ul>
+  <span class="nav-badge">CET138 Portfolio</span>
+  <button class="nav-hamburger" id="navHam" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<ul class="nav-mobile" id="navMobile">
+  <li><a href="index.html">About</a></li>
+  <li><a href="fullstack.html">Full Stack</a></li>
+  <li><a href="html.html">HTML</a></li>
+  <li><a href="css.html">CSS</a></li>
+  <li><a href="bootstrap.html">Bootstrap</a></li>
+  <li><a href="javascript.html" class="active">JavaScript</a></li>
+</ul>
+
+<div class="page-hero" style="--pg-accent:#fbd38d;--pg-color:rgba(251,211,141,.06);">
+  <div class="page-hero-grid"></div><div class="page-hero-glow"></div>
+  <div class="page-hero-content">
+    <div>
+      <div class="page-breadcrumb"><a href="index.html">Home</a><span>/</span>JavaScript</div>
+      <div class="page-tag" style="--pg-accent:#fbd38d">Topic 05 / 05</div>
+      <h1 class="page-title">JavaScript — <em>Behaviour & Logic</em></h1>
+      <p class="page-desc">JavaScript is the programming language of the web. It enables dynamic content, DOM manipulation, event handling, asynchronous operations, and complete interactivity. Every demo on this page is powered by vanilla JS.</p>
+    </div>
+    <img class="page-hero-img" src="https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?w=700&q=80" alt="JavaScript code"/>
+  </div>
+</div>
+
+<section class="content-section">
+  <div class="section-label">Concepts</div>
+  <h2 class="section-title reveal">Core JavaScript <em>Concepts</em></h2>
+  <p class="section-desc reveal">JavaScript covers a wide range of features for building interactive web applications.</p>
+  <div class="concept-grid reveal">
+    <div class="concept-card" style="--cc-color:#63b3ed"><div class="concept-title">DOM Manipulation</div><div class="concept-text">Selecting, modifying, adding, and removing HTML elements dynamically using document methods.</div></div>
+    <div class="concept-card" style="--cc-color:#f6ad55"><div class="concept-title">Event Handling</div><div class="concept-text">Listening and responding to user interactions like clicks, key presses, and form submissions.</div></div>
+    <div class="concept-card" style="--cc-color:#68d391"><div class="concept-title">Functions & Scope</div><div class="concept-text">Reusable blocks of code. ES6 arrow functions, closures, and lexical scope management.</div></div>
+    <div class="concept-card" style="--cc-color:#b794f4"><div class="concept-title">Async / Await</div><div class="concept-text">Handling asynchronous operations like API calls using Promises, async functions, and await.</div></div>
+    <div class="concept-card" style="--cc-color:#fc8181"><div class="concept-title">Arrays & Objects</div><div class="concept-text">Data structures for storing collections — map, filter, reduce for functional transformations.</div></div>
+    <div class="concept-card" style="--cc-color:#fbd38d"><div class="concept-title">ES6+ Features</div><div class="concept-text">Template literals, destructuring, spread operator, optional chaining, and modules.</div></div>
+  </div>
+</section>
+
+<section class="content-section alt">
+  <div class="section-label">Live Demos</div>
+  <h2 class="section-title reveal">Interactive <em>JavaScript Demos</em></h2>
+  <p class="section-desc reveal">All four widgets below are built entirely with vanilla JavaScript — no libraries needed.</p>
+  <div class="js-demos reveal">
+    <div class="js-widget">
+      <div class="widget-header">⚙️ Interactive Counter</div>
+      <div class="widget-body">
+        <div class="counter-display" id="counter">0</div>
+        <div class="counter-btns">
+          <button class="counter-btn" onclick="changeCounter(-10)">−10</button>
+          <button class="counter-btn" onclick="changeCounter(-1)">−</button>
+          <button class="counter-btn reset" onclick="resetCounter()">Reset</button>
+          <button class="counter-btn" onclick="changeCounter(1)">+</button>
+          <button class="counter-btn" onclick="changeCounter(10)">+10</button>
+        </div>
+      </div>
+    </div>
+    <div class="js-widget">
+      <div class="widget-header">🎨 RGB Color Mixer</div>
+      <div class="widget-body">
+        <div class="color-box" id="colorBox"></div>
+        <div class="slider-group"><div class="slider-label">Red <span id="r-val">99</span></div><input type="range" id="range-r" min="0" max="255" value="99" oninput="updateColor()"></div>
+        <div class="slider-group"><div class="slider-label">Green <span id="g-val">179</span></div><input type="range" id="range-g" min="0" max="255" value="179" oninput="updateColor()"></div>
+        <div class="slider-group"><div class="slider-label">Blue <span id="b-val">237</span></div><input type="range" id="range-b" min="0" max="255" value="237" oninput="updateColor()"></div>
+      </div>
+    </div>
+    <div class="js-widget">
+      <div class="widget-header">📝 Task Manager</div>
+      <div class="widget-body">
+        <div class="todo-input-row">
+          <input class="todo-input" id="todoInput" placeholder="Add a new task..." onkeydown="if(event.key==='Enter')addTodo()">
+          <button class="todo-add" onclick="addTodo()">Add</button>
+        </div>
+        <ul class="todo-list" id="todoList"></ul>
+      </div>
+    </div>
+    <div class="js-widget">
+      <div class="widget-header">⌨️ Typing Speed Test</div>
+      <div class="widget-body">
+        <div class="type-target" id="typeTarget"></div>
+        <textarea class="typing-area" id="typingArea" placeholder="Start typing the text above..." oninput="checkTyping()"></textarea>
+        <div class="type-stats">
+          <div>WPM: <span id="wpm">0</span></div>
+          <div>Accuracy: <span id="accuracy">100</span>%</div>
+          <div>Progress: <span id="progress">0</span>%</div>
+          <button style="margin-left:auto;background:transparent;border:1px solid var(--border);color:var(--text2);font-family:'DM Mono',monospace;font-size:.6rem;padding:.2rem .5rem;border-radius:.2rem;cursor:none;" onclick="resetTyping()">Reset</button>
+        </div>
+      </div>
+    </div>
+    <div class="js-widget" style="grid-column:1/-1;">
+      <div class="widget-header">🧠 JavaScript Quiz</div>
+      <div class="widget-body"><div id="quizContent"></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker-strip">
+  <div class="ticker-inner">
+    <span>HTML5</span><span class="a1">✦</span><span>CSS3</span><span class="a2">✦</span><span>JavaScript</span><span class="a3">✦</span><span>Bootstrap</span><span class="a1">✦</span><span>Full Stack Dev</span><span class="a2">✦</span><span>PHP</span><span class="a3">✦</span><span>REST APIs</span><span class="a1">✦</span><span>Responsive Design</span><span class="a2">✦</span><span>DOM Manipulation</span><span class="a3">✦</span><span>CET138</span><span class="a1">✦</span><span>Nirvendra Sunar</span><span class="a2">✦</span>
+    <span>HTML5</span><span class="a1">✦</span><span>CSS3</span><span class="a2">✦</span><span>JavaScript</span><span class="a3">✦</span><span>Bootstrap</span><span class="a1">✦</span><span>Full Stack Dev</span><span class="a2">✦</span><span>PHP</span><span class="a3">✦</span><span>REST APIs</span><span class="a1">✦</span><span>Responsive Design</span><span class="a2">✦</span><span>DOM Manipulation</span><span class="a3">✦</span><span>CET138</span><span class="a1">✦</span><span>Nirvendra Sunar</span><span class="a2">✦</span>
+  </div>
+</div>
+
+<section class="content-section">
+  <div class="two-col">
+    <div class="reveal">
+      <div class="section-label">Code</div>
+      <h2 class="section-title">JavaScript <em>Patterns</em></h2>
+      <p class="section-desc">Common JavaScript patterns used in the demos above.</p>
+      <div class="code-block">
+        <div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-filename">app.js</span><button class="code-copy" onclick="copyCode(this)">Copy</button></div>
+        <div class="code-body">
+<pre><span class="com">// 1. DOM Manipulation</span>
+<span class="kw">const</span> el = document.<span class="fn">getElementById</span>(<span class="str">'counter'</span>);
+el.textContent = <span class="num">42</span>;
+
+<span class="com">// 2. Event Listener</span>
+document.<span class="fn">querySelector</span>(<span class="str">'.btn'</span>)
+  .<span class="fn">addEventListener</span>(<span class="str">'click'</span>, (e) => {
+    <span class="fn">console.log</span>(<span class="str">'clicked!'</span>, e.target);
+  });
+
+<span class="com">// 3. Array methods (ES6+)</span>
+<span class="kw">const</span> todos = [<span class="str">'Learn JS'</span>, <span class="str">'Build app'</span>];
+<span class="kw">const</span> done  = todos.<span class="fn">filter</span>(t => t.done);
+<span class="kw">const</span> texts = todos.<span class="fn">map</span>(t => t.text);
+
+<span class="com">// 4. Fetch API (async/await)</span>
+<span class="kw">async function</span> <span class="fn">getData</span>() {
+  <span class="kw">const</span> res  = <span class="kw">await</span> <span class="fn">fetch</span>(<span class="str">'/api/data'</span>);
+  <span class="kw">const</span> json = <span class="kw">await</span> res.<span class="fn">json</span>();
+  <span class="kw">return</span> json;
+}
+
+<span class="com">// 5. Destructuring & Spread</span>
+<span class="kw">const</span> { name, age } = user;
+<span class="kw">const</span> newArr = [...arr, newItem];</pre>
+        </div>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="img-card" style="margin-bottom:1rem;"><img src="https://images.unsplash.com/photo-1555099962-4199c345e5dd?w=600&q=80" alt="developer coding"/><div class="img-caption">JavaScript brings web pages to life with dynamic behaviour</div></div>
+      <div class="img-card"><img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=600&q=80" alt="laptop code"/><div class="img-caption">ES6+ features make JavaScript cleaner and more powerful</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="page-nav">
+  <a href="bootstrap.html" class="page-nav-btn"><span class="page-nav-label">Previous</span>← Bootstrap</a>
+  <a href="index.html" class="page-nav-btn"><span class="page-nav-label">Back to</span>Home →</a>
+</div>
+<footer>
+  <div><div class="footer-logo">Nirvendra <span>Sunar</span></div><p>CET138 Full Stack Development — Assignment 1</p></div>
+  <p>© 2025 Nirvendra Sunar</p>
+</footer>
+<div id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="shared.js"></script>
+<script>
+let counterVal=0;
+function changeCounter(n){counterVal+=n;const el=document.getElementById('counter');el.textContent=counterVal;el.style.color=counterVal>0?'var(--accent3)':counterVal<0?'var(--accent4)':'var(--accent)';el.style.transform='scale(1.15)';setTimeout(()=>el.style.transform='',150);}
+function resetCounter(){counterVal=0;const el=document.getElementById('counter');el.textContent=0;el.style.color='var(--accent)';el.style.transform='scale(1.15)';setTimeout(()=>el.style.transform='',150);}
+function updateColor(){const r=document.getElementById('range-r').value,g=document.getElementById('range-g').value,b=document.getElementById('range-b').value;document.getElementById('r-val').textContent=r;document.getElementById('g-val').textContent=g;document.getElementById('b-val').textContent=b;document.getElementById('colorBox').style.background=`rgb(${r},${g},${b})`;}
+updateColor();
+const todos=[{text:'Learn HTML semantics',done:false},{text:'Master CSS Flexbox',done:false},{text:'Build a JS project',done:false}];
+function renderTodos(){const list=document.getElementById('todoList');list.innerHTML='';todos.forEach((t,i)=>{const li=document.createElement('li');li.className='todo-item'+(t.done?' done':'');li.innerHTML=`<div class="todo-check ${t.done?'checked':''}" onclick="toggleTodo(${i})">${t.done?'✓':''}</div><span>${t.text}</span><button class="todo-del" onclick="deleteTodo(${i})">✕</button>`;list.appendChild(li);});}
+renderTodos();
+function addTodo(){const inp=document.getElementById('todoInput');if(!inp.value.trim())return;todos.push({text:inp.value.trim(),done:false});inp.value='';renderTodos();}
+function toggleTodo(i){todos[i].done=!todos[i].done;renderTodos();}
+function deleteTodo(i){todos.splice(i,1);renderTodos();}
+const typeText="The quick brown fox jumps over the lazy dog. JavaScript makes websites interactive and dynamic.";
+let typeStart=null;
+function buildTarget(){document.getElementById('typeTarget').innerHTML=typeText.split('').map((c,i)=>`<span class="char" id="c${i}">${c}</span>`).join('');document.getElementById('c0')?.classList.add('current');}
+buildTarget();
+function checkTyping(){const input=document.getElementById('typingArea').value;if(!typeStart&&input.length>0)typeStart=Date.now();let correct=0;typeText.split('').forEach((c,i)=>{const el=document.getElementById('c'+i);if(!el)return;el.classList.remove('correct','wrong','current');if(i<input.length){if(input[i]===c){el.classList.add('correct');correct++;}else el.classList.add('wrong');}else if(i===input.length)el.classList.add('current');});const elapsed=typeStart?(Date.now()-typeStart)/60000:0,words=input.trim().split(/\s+/).filter(Boolean).length;document.getElementById('wpm').textContent=elapsed>0?Math.round(words/elapsed):0;document.getElementById('accuracy').textContent=input.length>0?Math.round((correct/input.length)*100):100;document.getElementById('progress').textContent=Math.round((input.length/typeText.length)*100);}
+function resetTyping(){document.getElementById('typingArea').value='';typeStart=null;buildTarget();['wpm','progress'].forEach(id=>document.getElementById(id).textContent=0);document.getElementById('accuracy').textContent=100;}
+const quizData=[{q:"Which keyword declares a block-scoped variable in ES6?",opts:["var","let","def","dim"],ans:1},{q:"Which method adds an item to the END of an array?",opts:["unshift","push","append","add"],ans:1},{q:"What does 'async/await' help handle in JavaScript?",opts:["CSS animations","Asynchronous operations","DOM styling","HTML validation"],ans:1},{q:"What method selects an element by its id?",opts:["querySelector","getElement","getElementById","findById"],ans:2}];
+let qIdx=0,score=0,answered=false;
+function renderQuiz(){const d=quizData[qIdx];document.getElementById('quizContent').innerHTML=`<div class="quiz-q">Q${qIdx+1}/${quizData.length}: ${d.q}</div><div class="quiz-options">${d.opts.map((o,i)=>`<button class="quiz-opt" onclick="answerQuiz(${i})">${o}</button>`).join('')}</div><div class="quiz-result" id="qResult"></div>`;}
+function answerQuiz(i){if(answered)return;answered=true;const btns=document.querySelectorAll('.quiz-opt');btns[i].classList.add(i===quizData[qIdx].ans?'correct':'wrong');if(i===quizData[qIdx].ans){score++;btns[i].textContent='✓ '+btns[i].textContent;}else{btns[i].textContent='✗ '+btns[i].textContent;btns[quizData[qIdx].ans].classList.add('correct');}document.getElementById('qResult').innerHTML=qIdx<quizData.length-1?`<button onclick="nextQ()" style="margin-top:.6rem;background:var(--accent);color:var(--bg);border:none;border-radius:.25rem;padding:.4rem .9rem;font-family:'Syne',sans-serif;font-weight:700;font-size:.7rem;cursor:none;">Next Question →</button>`:`<div style="margin-top:.8rem">Quiz complete! Score: <span class="quiz-score">${score+1}/${quizData.length}</span> <button onclick="restartQ()" style="margin-left:1rem;background:transparent;border:1px solid var(--border);color:var(--text2);border-radius:.25rem;padding:.3rem .7rem;font-family:'DM Mono',monospace;font-size:.65rem;cursor:none;">Restart</button></div>`;}
+function nextQ(){qIdx++;answered=false;renderQuiz();}
+function restartQ(){qIdx=0;score=0;answered=false;renderQuiz();}
+renderQuiz();
+</script>
+</body>
+</html>

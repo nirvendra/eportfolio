@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Full Stack Development | CET138 — Nirvendra Sunar</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div id="cursor"></div>
+<div id="cursor-trail"></div>
+<nav>
+  <a class="nav-logo" href="index.html">Nirvendra<span> Sunar</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">About</a></li>
+    <li><a href="fullstack.html" class="active">Full Stack</a></li>
+    <li><a href="html.html">HTML</a></li>
+    <li><a href="css.html">CSS</a></li>
+    <li><a href="bootstrap.html">Bootstrap</a></li>
+    <li><a href="javascript.html">JavaScript</a></li>
+  </ul>
+  <span class="nav-badge">CET138 Portfolio</span>
+  <button class="nav-hamburger" id="navHam" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<ul class="nav-mobile" id="navMobile">
+  <li><a href="index.html">About</a></li>
+  <li><a href="fullstack.html" class="active">Full Stack</a></li>
+  <li><a href="html.html">HTML</a></li>
+  <li><a href="css.html">CSS</a></li>
+  <li><a href="bootstrap.html">Bootstrap</a></li>
+  <li><a href="javascript.html">JavaScript</a></li>
+</ul>
+
+<div class="page-hero" style="--pg-accent:#63b3ed;--pg-color:rgba(99,179,237,.07);">
+  <div class="page-hero-grid"></div><div class="page-hero-glow"></div>
+  <div class="page-hero-content">
+    <div>
+      <div class="page-breadcrumb"><a href="index.html">Home</a><span>/</span>Full Stack</div>
+      <div class="page-tag">Topic 01 / 05</div>
+      <h1 class="page-title">What is <em>Full Stack Development?</em></h1>
+      <p class="page-desc">Full stack development is the ability to work across both the frontend and backend of a web application — including databases and deployment. A full stack developer understands the entire lifecycle of a web app.</p>
+    </div>
+    <img class="page-hero-img" src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=700&q=80" alt="Full Stack Dev"/>
+  </div>
+</div>
+
+<section class="content-section">
+  <div class="two-col align-center">
+    <div class="reveal">
+      <div class="section-label">Overview</div>
+      <h2 class="section-title">The Complete <em>Web Stack</em></h2>
+      <p class="section-desc">A full stack developer builds every layer of a web application. On the <strong style="color:var(--accent)">frontend</strong>, they create the user interface with HTML, CSS, and JavaScript. On the <strong style="color:var(--accent2)">backend</strong>, they write server-side logic, handle APIs, and manage <strong style="color:var(--accent3)">databases</strong>.</p>
+      <div class="stat-row">
+        <div class="stat-box"><span class="stat-num">4</span><span class="stat-label">Stack Layers</span></div>
+        <div class="stat-box"><span class="stat-num" style="color:var(--accent2)">2+</span><span class="stat-label">Years Learning</span></div>
+        <div class="stat-box"><span class="stat-num" style="color:var(--accent3)">∞</span><span class="stat-label">Possibilities</span></div>
+      </div>
+    </div>
+    <div class="img-mosaic reveal">
+      <img src="https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=500&q=80" alt="server"/>
+      <img src="https://images.unsplash.com/photo-1561736778-92e52a7769ef?w=400&q=80" alt="database"/>
+      <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4" alt="code"/>
+    </div>
+  </div>
+</section>
+
+<div class="ticker-strip">
+  <div class="ticker-inner">
+    <span>HTML5</span><span class="a1">✦</span><span>CSS3</span><span class="a2">✦</span><span>JavaScript</span><span class="a3">✦</span><span>Bootstrap</span><span class="a1">✦</span><span>Full Stack Dev</span><span class="a2">✦</span><span>PHP</span><span class="a3">✦</span><span>REST APIs</span><span class="a1">✦</span><span>Responsive Design</span><span class="a2">✦</span><span>DOM Manipulation</span><span class="a3">✦</span><span>CET138</span><span class="a1">✦</span><span>Nirvendra Sunar</span><span class="a2">✦</span>
+    <span>HTML5</span><span class="a1">✦</span><span>CSS3</span><span class="a2">✦</span><span>JavaScript</span><span class="a3">✦</span><span>Bootstrap</span><span class="a1">✦</span><span>Full Stack Dev</span><span class="a2">✦</span><span>PHP</span><span class="a3">✦</span><span>REST APIs</span><span class="a1">✦</span><span>Responsive Design</span><span class="a2">✦</span><span>DOM Manipulation</span><span class="a3">✦</span><span>CET138</span><span class="a1">✦</span><span>Nirvendra Sunar</span><span class="a2">✦</span>
+  </div>
+</div>
+
+<section class="content-section alt">
+  <div class="section-label">Architecture</div>
+  <h2 class="section-title reveal">Stack <em>Layers Explained</em></h2>
+  <p class="section-desc reveal">Each layer of the stack has a specific responsibility and communicates with the layers above and below it.</p>
+  <div class="two-col reveal">
+    <div>
+      <div class="stack-diagram">
+        <div class="stack-layer" style="--layer-color:#63b3ed"><span class="layer-label">Client</span><div class="layer-items"><span class="layer-item">HTML5</span><span class="layer-item">CSS3</span><span class="layer-item">JavaScript</span><span class="layer-item">React / Vue</span></div></div>
+        <div class="layer-arrow">↕</div>
+        <div class="stack-layer" style="--layer-color:#f6ad55"><span class="layer-label">Server</span><div class="layer-items"><span class="layer-item">PHP</span><span class="layer-item">Express</span><span class="layer-item">REST APIs</span><span class="layer-item">Auth</span></div></div>
+        <div class="layer-arrow">↕</div>
+        <div class="stack-layer" style="--layer-color:#68d391"><span class="layer-label">Database</span><div class="layer-items"><span class="layer-item">MySQL</span><span class="layer-item">MongoDB</span><span class="layer-item">PostgreSQL</span><span class="layer-item">Redis</span></div></div>
+        <div class="layer-arrow">↕</div>
+        <div class="stack-layer" style="--layer-color:#b794f4"><span class="layer-label">DevOps</span><div class="layer-items"><span class="layer-item">Git</span><span class="layer-item">Docker</span><span class="layer-item">CI/CD</span><span class="layer-item">Cloud</span></div></div>
+      </div>
+    </div>
+    <div class="code-block" style="align-self:start;">
+      <div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-filename">fullstack.js</span><button class="code-copy" onclick="copyCode(this)">Copy</button></div>
+      <div class="code-body">
+<pre><span class="com">// Full Stack: Frontend meets Backend</span>
+
+<span class="com">// CLIENT (Browser)</span>
+<span class="kw">const</span> <span class="fn">fetchUsers</span> = <span class="kw">async</span> () => {
+  <span class="kw">const</span> res  = <span class="kw">await</span> <span class="fn">fetch</span>(<span class="str">'/api/users'</span>);
+  <span class="kw">const</span> data = <span class="kw">await</span> res.<span class="fn">json</span>();
+  <span class="fn">renderList</span>(data);
+};
+
+<span class="com">// SERVER (PHP / Express)</span>
+app.<span class="fn">get</span>(<span class="str">'/api/users'</span>, <span class="kw">async</span> (req, res) => {
+  <span class="kw">const</span> users = <span class="kw">await</span> db.<span class="fn">query</span>(
+    <span class="str">'SELECT * FROM users'</span>
+  );
+  res.<span class="fn">json</span>(users);
+});
+
+<span class="com">// DATABASE schema</span>
+<span class="com">-- CREATE TABLE users (</span>
+<span class="com">--   id INT PRIMARY KEY,</span>
+<span class="com">--   name VARCHAR(100),</span>
+<span class="com">--   email VARCHAR(200)</span>
+<span class="com">-- );</span></pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section">
+  <div class="section-label">Roles</div>
+  <h2 class="section-title reveal">Developer <em>Specialisations</em></h2>
+  <p class="section-desc reveal">Within web development there are different roles, each focusing on a different part of the stack.</p>
+  <div class="role-cards reveal">
+    <div class="role-card" style="--rc-color:#63b3ed"><div class="role-icon">🖥️</div><div class="role-title">Frontend Developer</div><div class="role-text">Focuses on the user interface and user experience. Works with HTML, CSS, JavaScript, and frontend frameworks like React or Vue.</div></div>
+    <div class="role-card" style="--rc-color:#f6ad55"><div class="role-icon">⚙️</div><div class="role-title">Backend Developer</div><div class="role-text">Builds the server-side logic, APIs, authentication, and database interactions. Works with PHP, Python, or other server languages.</div></div>
+    <div class="role-card" style="--rc-color:#68d391"><div class="role-icon">🌐</div><div class="role-title">Full Stack Developer</div><div class="role-text">Capable of working on all layers — from designing UIs to building APIs and managing databases. Versatile and adaptable.</div></div>
+  </div>
+  <div class="two-col align-center" style="margin-top:3rem;">
+    <div class="img-card reveal">
+      <img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=700&q=80" alt="developer working"/>
+      <div class="img-caption">Full stack developers work across all layers of the application</div>
+    </div>
+    <div class="reveal">
+      <h3 style="font-family:'Syne',sans-serif;font-size:1rem;margin-bottom:1.2rem;color:var(--text2);">Core Competencies</h3>
+      <div class="skill-item"><div class="skill-row"><span class="skill-name">HTML & Semantic Markup</span><span class="skill-pct">90%</span></div><div class="skill-bar"><div class="skill-fill" style="--fill-color:#f6ad55" data-width="90"></div></div></div>
+      <div class="skill-item"><div class="skill-row"><span class="skill-name">CSS & Responsive Design</span><span class="skill-pct">85%</span></div><div class="skill-bar"><div class="skill-fill" style="--fill-color:#b794f4" data-width="85"></div></div></div>
+      <div class="skill-item"><div class="skill-row"><span class="skill-name">JavaScript (ES6+)</span><span class="skill-pct">80%</span></div><div class="skill-bar"><div class="skill-fill" style="--fill-color:#fbd38d" data-width="80"></div></div></div>
+      <div class="skill-item"><div class="skill-row"><span class="skill-name">Bootstrap Framework</span><span class="skill-pct">85%</span></div><div class="skill-bar"><div class="skill-fill" style="--fill-color:#68d391" data-width="85"></div></div></div>
+      <div class="skill-item"><div class="skill-row"><span class="skill-name">PHP / Express</span><span class="skill-pct">70%</span></div><div class="skill-bar"><div class="skill-fill" style="--fill-color:#63b3ed" data-width="70"></div></div></div>
+      <div class="skill-item"><div class="skill-row"><span class="skill-name">Databases (SQL/NoSQL)</span><span class="skill-pct">65%</span></div><div class="skill-bar"><div class="skill-fill" style="--fill-color:#fc8181" data-width="65"></div></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="page-nav">
+  <a href="index.html" class="page-nav-btn"><span class="page-nav-label">Previous</span>← Home</a>
+  <a href="html.html" class="page-nav-btn"><span class="page-nav-label">Next</span>HTML →</a>
+</div>
+<footer>
+  <div><div class="footer-logo">Nirvendra <span>Sunar</span></div><p>CET138 Full Stack Development — Assignment 1</p></div>
+  <p>© 2025 Nirvendra Sunar</p>
+</footer>
+<div id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="shared.js"></script>
+</body>
+</html>
